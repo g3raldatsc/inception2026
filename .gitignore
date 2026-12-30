@@ -7,6 +7,7 @@
 # Pengecualian file utama di root
 !/README.md
 !/requirements.txt
+!/DSC_apa ya namanya, bingung juga_PPT.pptx
 
 # Pengecualian folder beserta seluruh isinya
 !/0_GET-STARTED/

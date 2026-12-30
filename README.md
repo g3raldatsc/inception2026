@@ -62,6 +62,6 @@ Untuk level Merah pada validasi, presisinya 74% dan recall 30%: alarm cukup dapa
 
 ## Tim
 
-![Logo DCT](xLain-Lain/img/0_logo_dct.png)
+![LLLOOOGGGOOO DCT](0_logo_dct.png)
 
 "apa ya namanya, bingung juga" part of Daigaku Coffee Time
